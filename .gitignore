@@ -1,0 +1,7 @@
+__pycache__/
+*.pkl
+*.pyc
+DL_Dataset/
+faces_found/
+test_image*.png
+test_image*.jpg
